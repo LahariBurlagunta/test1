@@ -20,3 +20,10 @@ print("No")
 
 This is the  version-3
 This is a palindrome program
+
+This is the version-4
+s="malayalam"
+if s==s[::-1]:
+  print("YES")
+else:
+  print("NO")
